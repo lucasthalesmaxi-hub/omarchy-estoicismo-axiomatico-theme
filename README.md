@@ -3,7 +3,7 @@
 A dark gold-and-slate theme for [Omarchy](https://omarchy.org) — Stoic geometry,
 cosmic naturalism, old gold on blue-black.
 
-**Omarchy 4.6** · dark · 6 wallpapers · WCAG-checked
+**Omarchy 4.6** · dark · 6 wallpapers · contrast-checked
 
 ![Estoicismo Axiomático — terminal and Neovim](preview.jpg)
 
@@ -92,10 +92,11 @@ copper, and blue is information.
 ## Validation
 
 - `omarchy agent look theme` — no problems, 6 backgrounds.
-- `hyprctl configerrors` — empty on Omarchy 4.6 / Hyprland 0.57.
+- `hyprctl configerrors` — empty on Omarchy 4.6 / Hyprland 0.57 (author's machine).
 - All wallpapers are at least 1920×1080 and dark enough for light text.
-- `--muted` clears 4.5:1 and `--dim` clears 3.2:1 after Omarchy's contrast
-  floors are applied.
+- Foreground 14.20:1, accent 7.10:1, muted 5.09:1, and dark foreground 4.61:1
+  on the background. All ANSI colors clear 3:1; the UI small-text colors clear
+  4.5:1. Contrast is measured with the WCAG relative-luminance formula.
 
 ## Compatibility
 
