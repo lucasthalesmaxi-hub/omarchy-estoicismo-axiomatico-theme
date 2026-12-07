@@ -1,0 +1,52 @@
+return {
+  {
+    "omacom/aether.nvim",
+    branch = "v3",
+    name = "aether",
+    priority = 1000,
+    opts = {
+      colors = {
+        bg = "#0f1419",
+        dark_bg = "#0b0f13",
+        darker_bg = "#090d11",
+        lighter_bg = "#1e2935",
+
+        fg = "#e6e1d6",
+        dark_fg = "#66829b",
+        light_fg = "#d5cfc2",
+        bright_fg = "#f2ede2",
+        muted = "#7b8892",
+
+        red = "#cd6558",
+        yellow = "#d6b45e",
+        orange = "#c07a3e",
+        green = "#76a382",
+        cyan = "#67a0a5",
+        blue = "#6b87a0",
+        magenta = "#9a7fa6",
+        brown = "#8a7050",
+
+        bright_red = "#e07d70",
+        bright_yellow = "#e8cc82",
+        bright_green = "#8fbd9a",
+        bright_cyan = "#7fbfc4",
+        bright_blue = "#85a2ba",
+        bright_magenta = "#b39cbe",
+
+        accent = "#c49a45",
+        cursor = "#c49a45",
+        foreground = "#e6e1d6",
+        background = "#0f1419",
+        selection = "#26323e",
+        selection_foreground = "#e6e1d6",
+        selection_background = "#26323e",
+      },
+    },
+  },
+  {
+    "LazyVim/LazyVim",
+    opts = {
+      colorscheme = "aether",
+    },
+  },
+}

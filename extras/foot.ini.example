@@ -1,0 +1,31 @@
+[colors-dark]
+foreground=e6e1d6
+background=0f1419
+# Blur only applies while the background is see-through, as with Glassy windows,
+# and foot reads it only at launch, so it is on from the start.
+blur=yes
+selection-foreground=e6e1d6
+selection-background=26323e
+
+# Cursor dourado (o template do Omarchy 4.6 usaria bright_foreground).
+cursor=0f1419 c49a45
+
+regular0=0f1419
+regular1=cd6558
+regular2=76a382
+regular3=d6b45e
+regular4=6b87a0
+regular5=9a7fa6
+regular6=67a0a5
+regular7=e6e1d6
+
+# bright0 fica no slate escuro original: comentários do terminal continuam
+# discretos, enquanto o muted da UI (#7b8892) cuida do Neovim/btop/Obsidian.
+bright0=4a5866
+bright1=e07d70
+bright2=8fbd9a
+bright3=e8cc82
+bright4=85a2ba
+bright5=b39cbe
+bright6=7fbfc4
+bright7=f2ede2

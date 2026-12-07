@@ -1,0 +1,71 @@
+# Estoicismo Axiomático — v2
+# Geometria & Naturalismo Cósmico — dark
+#
+# Omarchy 4.6 lê as chaves canônicas abaixo (as que os templates de
+# /usr/share/omarchy/default/themed consomem). cursor, selection_* e color0..15
+# ficam como aliases para terminais que leem ANSI diretamente.
+#
+# v2: muted legível, amarelo/laranja separados do accent, azul e dark_fg acima
+# de 4.5:1, superfícies um pouco mais definidas. Núcleo (bg/fg/accent/bordas)
+# preservado.
+
+mode = "dark"
+
+accent = "#c49a45"
+selection = "#26323e"
+selection_background = "#26323e"
+selection_foreground = "#e6e1d6"
+muted = "#7b8892"
+cursor = "#c49a45"
+
+background = "#0f1419"
+dark_background = "#0b0f13"
+darker_background = "#090d11"
+lighter_background = "#1e2935"
+
+foreground = "#e6e1d6"
+dark_foreground = "#66829b"
+light_foreground = "#d5cfc2"
+bright_foreground = "#f2ede2"
+
+hyprland_active_border = "rgba(c49a45ee) rgba(5c768dee) 45deg"
+hyprland_inactive_border = "rgba(26323d99)"
+
+active_border_color = "#c49a45"
+active_tab_background = "#6b87a0"
+
+red = "#cd6558"
+yellow = "#d6b45e"
+orange = "#c07a3e"
+green = "#76a382"
+cyan = "#67a0a5"
+blue = "#6b87a0"
+magenta = "#9a7fa6"
+brown = "#8a7050"
+
+bright_red = "#e07d70"
+bright_yellow = "#e8cc82"
+bright_green = "#8fbd9a"
+bright_cyan = "#7fbfc4"
+bright_blue = "#85a2ba"
+bright_magenta = "#b39cbe"
+
+# ANSI 0–7 (aliases; o foot.ini do tema fixa o bright black em #4a5866)
+color0 = "#0f1419"
+color1 = "#cd6558"
+color2 = "#76a382"
+color3 = "#d6b45e"
+color4 = "#6b87a0"
+color5 = "#9a7fa6"
+color6 = "#67a0a5"
+color7 = "#d5cfc2"
+
+# ANSI 8–15
+color8 = "#4a5866"
+color9 = "#e07d70"
+color10 = "#8fbd9a"
+color11 = "#e8cc82"
+color12 = "#85a2ba"
+color13 = "#b39cbe"
+color14 = "#7fbfc4"
+color15 = "#f2ede2"

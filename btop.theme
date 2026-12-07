@@ -1,0 +1,97 @@
+# btop theme — Estoicismo Axiomático v2
+# Divisórias mais escuras que o muted para não competir com o conteúdo;
+# texto inativo legível; gradientes slate → teal → ouro.
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#0f1419"
+
+# Main text color
+theme[main_fg]="#e6e1d6"
+
+# Title color for boxes
+theme[title]="#e6e1d6"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#c49a45"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#26323e"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#c49a45"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7b8892"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#d5cfc2"
+
+# Background color of the percentage meters
+theme[meter_bg]="#26323e"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#d5cfc2"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#9a7fa6"
+theme[mem_box]="#76a382"
+theme[net_box]="#cd6558"
+theme[proc_box]="#c49a45"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2a3540"
+
+# Temperature graph color (Green -> Yellow -> Red)
+theme[temp_start]="#76a382"
+theme[temp_mid]="#d6b45e"
+theme[temp_end]="#cd6558"
+
+# CPU graph colors (Teal -> Blue -> Magenta)
+theme[cpu_start]="#67a0a5"
+theme[cpu_mid]="#6b87a0"
+theme[cpu_end]="#9a7fa6"
+
+# Mem/Disk free meter
+theme[free_start]="#9a7fa6"
+theme[free_mid]="#6b87a0"
+theme[free_end]="#67a0a5"
+
+# Mem/Disk cached meter
+theme[cached_start]="#6b87a0"
+theme[cached_mid]="#67a0a5"
+theme[cached_end]="#9a7fa6"
+
+# Mem/Disk available meter
+theme[available_start]="#c49a45"
+theme[available_mid]="#cd6558"
+theme[available_end]="#cd6558"
+
+# Mem/Disk used meter (Green -> Teal -> Blue)
+theme[used_start]="#76a382"
+theme[used_mid]="#67a0a5"
+theme[used_end]="#6b87a0"
+
+# Download graph colors
+theme[download_start]="#c49a45"
+theme[download_mid]="#cd6558"
+theme[download_end]="#cd6558"
+
+# Upload graph colors (Green -> Teal -> Blue)
+theme[upload_start]="#76a382"
+theme[upload_mid]="#67a0a5"
+theme[upload_end]="#6b87a0"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#67a0a5"
+theme[process_mid]="#6b87a0"
+theme[process_end]="#9a7fa6"
+
+# Graph gradient colors (spectrum shades from background to foreground)
+theme[gradient_color_0]="#0f1419"
+theme[gradient_color_1]="#1e2935"
+theme[gradient_color_2]="#26323e"
+theme[gradient_color_3]="#3a4754"
+theme[gradient_color_4]="#6b87a0"
+theme[gradient_color_5]="#e6e1d6"
+theme[gradient_color_6]="#d5cfc2"
+theme[gradient_color_7]="#f2ede2"
