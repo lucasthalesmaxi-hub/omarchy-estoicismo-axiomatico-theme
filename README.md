@@ -107,11 +107,12 @@ copper, and blue is information.
 ## Optional extras
 
 Omarchy treats a theme installed from git as untrusted for executable content:
-it drops `foot.ini`, `*.lua`, `alacritty.toml`, `kitty.conf`, and `vscode.json`.
-The core theme is complete without them. If you want the last 5%:
+it drops `foot.ini`, `*.lua`, `alacritty.toml`, `ghostty.conf`, `kitty.conf`,
+and `vscode.json`. The core theme is complete without them. If you want the
+last 5%, from the theme directory:
 
 ```bash
-./extras/install-foot-cursor.sh
+~/.config/omarchy/themes/estoicismo-axiomatico/extras/install-foot-cursor.sh
 ```
 
 This installs a small theme-set hook that reapplies the gold cursor to running
