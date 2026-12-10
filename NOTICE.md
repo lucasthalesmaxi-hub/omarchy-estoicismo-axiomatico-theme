@@ -1,7 +1,7 @@
 # Third-party assets
 
 The MIT license in [LICENSE](LICENSE) covers the theme configuration, the
-documentation, and the generated astrolabe (`backgrounds/0-axiomatic-astrolabe.png`).
+documentation, and the generated astrolabe (`backgrounds/0-axiomatic-astrolabe.webp`).
 
 The wallpapers `backgrounds/1-observatory.jpg` through
 `backgrounds/5-marble.jpg` are third-party works sourced from Wallhaven. They

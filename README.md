@@ -43,15 +43,15 @@ omarchy theme set estoicismo-axiomatico
 - **Two curated overrides** that survive `omarchy theme install`:
   `shell.toml` (bar alpha 0.94, 1 px popup/tooltip/notification borders) and
   `btop.theme` (readable inactive text, quiet dividers, slate→teal→gold graphs).
-- **Optional extras** for the gold terminal cursor and the matching Neovim
-  cursor. Omarchy strips terminal configs and Lua from themes installed from git,
-  so these are opt-in; see [extras/README.md](extras/README.md).
+- **Optional foot palette** with the gold terminal cursor. Omarchy strips
+  terminal configs from themes installed from git, so `extras/foot.ini.example`
+  is an opt-in reference; the theme works without it.
 
 ## Wallpapers
 
 <table>
   <tr>
-    <td align="center"><a href="backgrounds/0-axiomatic-astrolabe.png"><img src="thumbnails/0-axiomatic-astrolabe.jpg" alt="Axiomatic Astrolabe"></a><br><strong>Axiomatic Astrolabe</strong><br><sub>generated signature</sub></td>
+    <td align="center"><a href="backgrounds/0-axiomatic-astrolabe.webp"><img src="thumbnails/0-axiomatic-astrolabe.jpg" alt="Axiomatic Astrolabe"></a><br><strong>Axiomatic Astrolabe</strong><br><sub>generated signature</sub></td>
     <td align="center"><a href="backgrounds/1-observatory.jpg"><img src="thumbnails/1-observatory.jpg" alt="Observatory"></a><br><strong>Observatory</strong><br><sub>telescope and gold beam</sub></td>
     <td align="center"><a href="backgrounds/2-eclipse.jpg"><img src="thumbnails/2-eclipse.jpg" alt="Solar Eclipse"></a><br><strong>Solar Eclipse</strong><br><sub>light around the dark</sub></td>
   </tr>
@@ -104,21 +104,21 @@ copper, and blue is information.
 - Hyprland Lua config (the Omarchy 4.6 layout).
 - 1920×1080 and larger displays; the geometry wallpaper is 3840×2160.
 
-## Optional extras
+## Optional foot palette
 
 Omarchy treats a theme installed from git as untrusted for executable content:
 it drops `foot.ini`, `*.lua`, `alacritty.toml`, `ghostty.conf`, `kitty.conf`,
 and `vscode.json`. The core theme is complete without them. If you want the
-last 5%, from the theme directory:
+complete foot palette with the explicit gold cursor, copy
+[extras/foot.ini.example](extras/foot.ini.example) over the staged theme file:
 
 ```bash
-~/.config/omarchy/themes/estoicismo-axiomatico/extras/install-foot-cursor.sh
+cp ~/.config/omarchy/themes/estoicismo-axiomatico/extras/foot.ini.example \
+  ~/.local/state/omarchy/current/theme/foot.ini
 ```
 
-This installs a small theme-set hook that reapplies the gold cursor to running
-foot terminals. For Neovim, see [extras/README.md](extras/README.md); the
-generated Neovim theme already uses the v2 palette, and the example only changes
-the cursor to gold.
+Omarchy replaces the staged file on the next theme switch; the ANSI palette
+itself is already generated correctly from `colors.toml`.
 
 ## Credits
 
